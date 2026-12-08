@@ -27,7 +27,7 @@
 
 ## 隐私、反馈与许可
 
-不要提交银行凭证、账户信息、家庭成员隐私或私人聊天。输入内容由所用 AI 平台及其设置处理。本仓库没有安装依赖或运行服务。通过 [GitHub Issues](https://github.com/michalflowers245-alt/wealth-values-coaching-skill/issues) 提交可复现的问题；贡献和维护说明见 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [CHANGELOG.md](CHANGELOG.md)。MIT 范围见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
+不要提交银行凭证、账户信息、家庭成员隐私或私人聊天。输入内容由所用 AI 平台及其设置处理。本仓库没有安装依赖或运行服务。通过 [GitHub Issues](https://github.com/michalflowers245-alt/wealth-values-coaching-skill/issues) 提交可复现的问题；贡献和维护说明见 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [CHANGELOG.md](CHANGELOG.md)。MIT 范围见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。对标项目及核查日期见 [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md)。
 
 ## 公开版本说明
 
