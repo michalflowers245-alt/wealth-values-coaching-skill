@@ -35,3 +35,7 @@ Skill 默认先给一句立场，再指出所对应的公开观点，说明哪�
 - 不提供律师、税务或持牌投资建议，不荐股荐基，不承诺收益。
 - 第三方作品、引文、录音和整理材料不自动获得 MIT 再分发许可；请先核对权利范围。见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
 - 提交问题请使用 [GitHub Issues](https://github.com/michalflowers245-alt/wealth-values-coaching-skill/issues)，不要附账号、私聊或财务凭证。贡献要求见 [CONTRIBUTING.md](CONTRIBUTING.md)，维护历史见 [CHANGELOG.md](CHANGELOG.md)，设计参考见 [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md)。
+
+## 当前公开材料复核（2026-12-08）
+
+当前公开分支包含 `Jack叔叔思想全书.md`。该文件记载其整理自 15 条 Bilibili 视频音频、约 2.93 小时转写，并引用多个账号发布的切片。仓库没有记录这些原作和转写整理物的再分发许可或授权凭证，因此权利状态按**未核实**处理；该文件仍可从 GitHub 下载，且不受 MIT 许可覆盖。`LICENSE-SCOPE.md` 是范围说明，不构成授权。核实权利人许可前，请勿复用或再发布该整理文件；若无法确认授权，后续公开版应移除或替换它。此次只补充说明，没有改动资料。
